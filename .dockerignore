@@ -1,0 +1,8 @@
+__pycache__
+*.pyc
+.pytest_cache
+.git
+.gitignore
+sensor_data.csv
+tests
+README.md
